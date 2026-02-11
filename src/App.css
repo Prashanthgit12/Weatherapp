@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  color: #fff;
+  transition: 0.4s;
+}
+
+/* 🌈 BACKGROUNDS */
+.clear.day {
+  background: linear-gradient(180deg, #4facfe, #00f2fe);
+}
+.clear.night {
+  background: linear-gradient(180deg, #0f2027, #203a43);
+}
+.cloudy {
+  background: linear-gradient(180deg, #616161, #9bc5c3);
+}
+.rain {
+  background: linear-gradient(180deg, #314755, #26a0da);
+}
+.snow {
+  background: linear-gradient(180deg, #83a4d4, #b6fbff);
+}
+.storm {
+  background: linear-gradient(180deg, #232526, #414345);
+}
+
+/* SEARCH */
+.search {
+  display: flex;
+  gap: 10px;
+}
+.search input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+.search button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* CURRENT */
+.current {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0;
+}
+.current h1 {
+  font-size: 64px;
+}
+.place {
+  font-size: 18px;
+}
+.date {
+  opacity: 0.9;
+}
+
+/* UNIT */
+.unit-toggle button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+/* HOURLY */
+.hourly {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+.hour {
+  min-width: 70px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  text-align: center;
+  padding: 10px;
+}
+
+/* DAILY */
+.daily {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.daily-item {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px;
+  border-radius: 16px;
+  text-align: center;
+  width: 13%;
+}
+.daily-day {
+  font-weight: bold;
+}
+.daily-temp {
+  font-size: 14px;
+}
+
+/* MISC */
+.loading {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+.error {
+  color: #ffdddd;
+}
